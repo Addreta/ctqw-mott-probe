@@ -1,5 +1,4 @@
-# CTQW as a Probe of the Mott Transition in the 1D Fermi-Hubbard Model
-
+# CTQW as a Probe of the Mott Crossover in the 1D Fermi-Hubbard Model
 A classical simulation study using continuous-time quantum walks on the 
 one-body density matrix to probe the Mott crossover.
 
