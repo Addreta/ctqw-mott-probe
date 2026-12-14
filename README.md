@@ -4,8 +4,8 @@ one-body density matrix to probe the Mott crossover.
 
 ## Motivation
 This work is motivated by a recent paper:
-Shah Ishmam Mohtashim, Manas Sajjan, Sabre Kais (2026)
-Continuous-time quantum-walk centrality for protein residue interaction networks
+Shah Ishmam Mohtashim, Manas Sajjan, Sabre Kais (2026),
+*Continuous-time quantum-walk centrality for protein residue interaction networks*
 
 This study applies the CTQW centrality framework to a physically derived 
 graph: the one-body density matrix (OBDM) of the Hubbard ground state
@@ -33,5 +33,5 @@ L=6, half filling, open chain, U/t = 0.5-16:
 pip install quspin numpy scipy matplotlib
 
 ## References
-Shah Ishmam Mohtashim, Manas Sajjan, Sabre Kais (2026)
-Continuous-time quantum-walk centrality for protein residue interaction networks
+Shah Ishmam Mohtashim, Manas Sajjan, Sabre Kais (2026),
+*Continuous-time quantum-walk centrality for protein residue interaction networks*
